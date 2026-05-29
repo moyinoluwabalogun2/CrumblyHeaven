@@ -1,0 +1,55 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  padding: 1rem;
+  background: rgba(8, 4, 2, 0.76);
+  backdrop-filter: blur(12px);
+  display: grid;
+  place-items: center;
+}
+
+.modal {
+  position: relative;
+  width: min(680px, 100%);
+  max-height: 88vh;
+  overflow-y: auto;
+  border-radius: 32px;
+  background: #2b160d;
+  border: 1px solid rgba(212, 165, 116, 0.24);
+  box-shadow: 0 35px 100px rgba(0, 0, 0, 0.5);
+}
+
+.closeBtn {
+  position: sticky;
+  top: 1rem;
+  float: right;
+  z-index: 3;
+  margin: 1rem 1rem -3rem 0;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff7ec;
+  font-size: 1.35rem;
+  font-weight: 900;
+}
+
+.spinner {
+  min-height: 60vh;
+  display: grid;
+  place-items: center;
+}
+
+@media (max-width: 620px) {
+  .overlay {
+    padding: 0;
+    align-items: end;
+  }
+
+  .modal {
+    width: 100%;
+    max-height: 92vh;
+    border-radius: 28px 28px 0 0;
+  }
+}

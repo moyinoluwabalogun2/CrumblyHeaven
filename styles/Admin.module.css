@@ -1,0 +1,89 @@
+.loginPage,
+.dashboardPage {
+  min-height: 100vh;
+  padding: 6rem 20px;
+}
+
+.loginPage.light,
+.dashboardPage.light {
+  background:
+    radial-gradient(circle at 15% 10%, rgba(212, 165, 116, 0.16), transparent 30%),
+    var(--light-bg);
+  color: var(--light-text);
+}
+
+.loginPage.dark,
+.dashboardPage.dark {
+  background:
+    radial-gradient(circle at 15% 10%, rgba(212, 165, 116, 0.12), transparent 30%),
+    var(--dark-bg);
+  color: var(--dark-text);
+}
+
+.loginPage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loginCard {
+  width: 100%;
+  max-width: 430px;
+  padding: 2.2rem;
+  border-radius: 30px;
+  border: 1px solid rgba(212, 165, 116, 0.18);
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.18);
+  text-align: center;
+}
+
+.light .loginCard {
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.loginLogo {
+  width: 68px;
+  height: 68px;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: white;
+  border-radius: 22px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 1.2rem;
+  font-weight: 900;
+  font-size: 1.4rem;
+}
+
+.loginCard h1 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.loginCard input {
+  width: 100%;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 18px;
+  border: 1px solid rgba(212, 165, 116, 0.22);
+  background: white;
+  color: #2b160d;
+}
+
+.loginCard button {
+  width: 100%;
+  min-height: 52px;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: white;
+  border-radius: 999px;
+  font-weight: 900;
+}
+
+.error {
+  color: #ff5a5f;
+  margin-bottom: 1rem;
+}
+
+.dashboardContainer {
+  max-width: 1280px;
+  margin: 0 auto;
+}
